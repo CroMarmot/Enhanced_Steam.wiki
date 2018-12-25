@@ -2,7 +2,7 @@ Welcome to the Enhanced_Steam wiki!
 
 based on https://github.com/jshackles/Enhanced_Steam
 
-what to change: https://github.com/CroMarmot/Enhanced_Steam/commit/3e5574377ebd11e18eafce8acfa548858020b65d
+what to change: https://github.com/CroMarmot/Enhanced_Steam/commit/f03a6809a543f5a0f68afabb8eec1fa414d1f5b0
 
 where is it
 
