@@ -11,3 +11,7 @@ where is it
 replace 9.8_0 with the newest version
 
 also may need disable and enable it in chrome extensions manager to make the change
+
+---------------------
+
+或者直接chrome里 加个cookie fakeCC:CN
